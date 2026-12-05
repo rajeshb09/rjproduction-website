@@ -1,9 +1,0 @@
-# Allow OpenAI Search to find this site in ChatGPT Search.
-User-agent: OAI-SearchBot
-Allow: /
-
-# Keep other crawlers allowed.
-User-agent: *
-Allow: /
-
-Sitemap: https://rjproduction.in/sitemap.xml
