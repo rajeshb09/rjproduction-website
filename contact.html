@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-page="contact">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071a35">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("rjp-theme")==="light"?"light":"dark"}catch{document.documentElement.dataset.theme="dark"}</script>
+  <meta name="description" content="Contact RJ PRODUCTION about CCTV installation, IT support, computer service, devices, web and app development, photography or video production.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RJ PRODUCTION">
+  <meta property="og:title" content="Contact RJ PRODUCTION | Ask About a Service">
+  <meta property="og:description" content="Contact RJ PRODUCTION about CCTV installation, IT support, computer service, devices, web and app development, photography or video production.">
+  <meta property="og:url" content="https://rjproduction.in/contact.html">
+  <link rel="canonical" href="https://rjproduction.in/contact.html">
+  <link rel="icon" type="image/png" href="assets/logo/rj-production-logo.png">
+  <link rel="apple-touch-icon" href="assets/logo/rj-production-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="site-effects.css">
+  <link rel="stylesheet" href="pages.css">
+  <title>Contact RJ PRODUCTION | Ask About a Service</title>
+</head>
+<body data-page="contact">
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="RJ PRODUCTION home">
+      <img class="brand-logo" src="assets/logo/rj-production-logo.png" alt="RJ PRODUCTION logo">
+      <span class="brand-copy"><strong>RJ PRODUCTION</strong><small>TECHNOLOGY & DIGITAL SOLUTIONS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a data-page="home" href="index.html">Home</a>
+      <a data-page="about" href="about.html">About</a>
+      <a data-page="work" href="work.html">Work</a>
+      <a data-page="services" href="services.html">Services</a>
+      <a data-page="process" href="process.html">Process</a>
+      <a data-page="contact" href="contact.html">Contact</a>
+      <button class="rj-colors-trigger" id="rjColorsTrigger" type="button" aria-label="Customize website text colors" aria-controls="rjColorsPanel" aria-expanded="false" title="Change text colors"><span aria-hidden="true">◉</span><span class="rj-colors-trigger-label">Colors</span></button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to night mode" aria-pressed="false"><span class="theme-toggle-icon">☾</span></button>
+    </nav>
+  </div>
+</header>
+<div class="rj-colors-backdrop" id="rjColorsBackdrop" hidden></div>
+<aside class="rj-colors-panel" id="rjColorsPanel" aria-label="Text color customization" aria-hidden="true" inert>
+  <div class="rj-colors-panel-head">
+    <div><span class="rj-colors-kicker">RJ PRODUCTION</span><h2>Text color studio</h2><p>Choose one color and the website text colors adjust automatically.</p></div>
+    <button type="button" class="rj-colors-close" id="rjColorsClose" aria-label="Close color settings">×</button>
+  </div>
+  <div class="rj-colors-panel-scroll">
+    <div class="rj-colors-presets">
+      <div class="rj-colors-presets-title"><strong>Quick gradient colors</strong><small>Applies automatically across all website text</small></div>
+      <button type="button" class="rj-colors-auto" id="rjColorsAuto" aria-pressed="false">▶ Auto change colors</button>
+      <div class="rj-colors-swatches" id="rjColorsSwatches"></div>
+    </div>
+    <p class="rj-colors-hint">Your selected palette is saved in this browser. Reset restores the original website colors.</p>
+    <button type="button" class="rj-colors-reset" id="rjColorsReset">↺ Reset all text colors</button>
+  </div>
+</aside>
+<main id="main-content">
+<section class="page-hero"><div class="container"><p class="eyebrow"><span class="eyebrow-dot"></span> CONTACT</p><h1>Let’s talk about <span>what you need.</span></h1><p>Choose a service and send an enquiry. Your message opens in WhatsApp for you to review.</p></div></section>
+<section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> LET’S CONNECT</div><h2>Have a project<br>in <span>mind?</span></h2><p>Share what you need. We’ll help you take the next step.</p>
+          <div class="contact-methods"><a href="https://wa.me/918286232467" target="_blank" rel="noopener" class="contact-method" id="whatsappContact"><span class="contact-method-icon wa-icon">✆</span><span><small>CHAT WITH US</small><strong>WhatsApp</strong></span><b>↗</b></a><a href="tel:+918286232467" class="contact-method" id="phoneContact"><span class="contact-method-icon phone-icon">⌕</span><span><small>CALL US</small><strong>Phone</strong></span><b>↗</b></a><a href="https://rjproduction.in/" target="_blank" rel="noopener" class="contact-method"><span class="contact-method-icon web-icon">↗</span><span><small>VISIT OUR WEBSITE</small><strong>rjproduction.in</strong></span><b>↗</b></a></div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-heading"><h3>Send an enquiry</h3><p>Fill in the details and continue on WhatsApp.</p></div>
+          <div class="form-row"><label for="name">Your name <span>*</span><input id="name" name="name" type="text" placeholder="Enter your name" required></label><label for="phone">Phone number <span>*</span><input id="phone" name="phone" type="tel" inputmode="tel" placeholder="Enter your phone number" required></label></div>
+          <label for="service">Service required <span>*</span><select id="service" name="service" required><option value="">Choose a service</option><option>Website Development</option><option>Mobile App Development</option><option>CCTV & Security</option><option>Computer & Laptop Service</option><option>Digital Marketing</option><option>Videography, Cinematic Production & Editing</option><option>Photography</option><option>AI & Creative Services</option><option>Graphic Design & Branding</option><option>Digital & Online Services</option><option>Refurbished Devices: Buy & Sell</option><option>IT & Online Support</option><option>Other / Not sure yet</option></select></label>
+          <label for="message">Tell us a little about your requirement <textarea id="message" name="message" rows="4" placeholder="What do you need help with?"></textarea></label>
+          <button type="submit" class="btn btn-primary form-submit">Continue on WhatsApp <span>↗</span></button>
+          <p class="form-privacy">Your message will open in WhatsApp for you to review before sending.</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-top">
+    <a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/logo/rj-production-logo.png" alt=""><span class="brand-copy"><strong>RJ PRODUCTION</strong><small>YOUR TRUSTED TECHNOLOGY PARTNER</small></span></a>
+    <p>Technology • Digital • Security • Promotion</p>
+    <a class="back-top" href="#top">Back to top ↑</a>
+  </div>
+  <div class="container footer-bottom"><span>© <span id="year"></span> RJ PRODUCTION. All rights reserved.</span><span>Made for better digital experiences.</span></div>
+</footer>
+<a class="floating-whatsapp" id="floatingWhatsapp" href="https://wa.me/918286232467" aria-label="Contact us on WhatsApp"><span>✆</span><small>WhatsApp</small></a>
+<script src="script.js" defer></script>
+</body>
+</html>

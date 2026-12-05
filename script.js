@@ -160,6 +160,13 @@
   // Mobile navigation.
   const menuToggle = $("#menuToggle");
   const mainNav = $("#mainNav");
+  const currentPage = root.dataset.page || body.dataset.page || "home";
+  $$("#mainNav a[data-page]").forEach(link => {
+    const active = link.dataset.page === currentPage;
+    link.classList.toggle("active", active);
+    if (active) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  });
   const closeMenu = () => {
     mainNav?.classList.remove("open");
     menuToggle?.setAttribute("aria-expanded", "false");
@@ -254,17 +261,7 @@
     revealItems.forEach(el => revealObserver.observe(el));
   } else revealItems.forEach(el => el.classList.add("visible"));
 
-  const sections = $$("main section[id]");
-  if ("IntersectionObserver" in window) {
-    const navObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          $$("#mainNav a").forEach(a => a.classList.toggle("active", a.getAttribute("href") === `#${entry.target.id}`));
-        }
-      });
-    }, { rootMargin: "-35% 0px -55% 0px" });
-    sections.forEach(section => navObserver.observe(section));
-  }
+  // Navigation is page-based now; active state is set from data-page above.
 
   // Graceful local-video fallback. Add the MP4 at the path noted in README.
   const video = $("#rjHeroVideo");
@@ -293,7 +290,7 @@
     whatsappNumber: "918286232467",
     phoneNumber: "+91 8286232467"
   };
-  const cleanNumber = value => String(value || "").replace(/\\D/g, "");
+  const cleanNumber = value => String(value || "").replace(/\D/g, "");
   const businessWhatsApp = cleanNumber(SITE_CONFIG.whatsappNumber);
   const businessPhone = cleanNumber(SITE_CONFIG.phoneNumber);
   const waContact = $("#whatsappContact");
@@ -321,6 +318,12 @@
   // Enquiry form validates required fields and opens a pre-filled WhatsApp message.
   const form = $("#contactForm");
   const status = $("#formStatus");
+  const serviceSelect = $("#service");
+  const requestedService = new URLSearchParams(window.location.search).get("service");
+  if (serviceSelect && requestedService) {
+    const matchingOption = [...serviceSelect.options].find(option => option.value === requestedService || option.text === requestedService);
+    if (matchingOption) serviceSelect.value = matchingOption.value || matchingOption.text;
+  }
   form?.addEventListener("submit", event => {
     event.preventDefault();
     const name = $("#name")?.value.trim() || "";
